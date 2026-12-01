@@ -84,10 +84,6 @@ Metaphrase-ai-main/
 ```powershell
 cd frontend
 npm run dev
-```
-Open **`http://localhost:5173`** in your browser.
-
-* **Admin Account:** `sannidhinavadeep6@gmail.com` / `admin123`
 
 ---
 
